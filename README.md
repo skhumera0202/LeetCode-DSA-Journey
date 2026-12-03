@@ -85,6 +85,7 @@ I believe consistent practice, patience, and understanding fundamentals are esse
 | [0004-median-of-two-sorted-arrays](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0015-3sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -137,6 +138,7 @@ I believe consistent practice, patience, and understanding fundamentals are esse
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0015-3sum) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -154,4 +156,8 @@ I believe consistent practice, patience, and understanding fundamentals are esse
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0014-longest-common-prefix) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
