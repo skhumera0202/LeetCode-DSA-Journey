@@ -91,6 +91,7 @@ I believe consistent practice, patience, and understanding fundamentals are esse
 | [0026-remove-duplicates-from-sorted-array](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0033-search-in-rotated-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -152,6 +153,7 @@ I believe consistent practice, patience, and understanding fundamentals are esse
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0004-median-of-two-sorted-arrays) |
+| [0033-search-in-rotated-sorted-array](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0033-search-in-rotated-sorted-array) |
 ## Divide and Conquer
 |  |
 | ------- |
