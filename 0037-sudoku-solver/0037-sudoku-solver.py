@@ -4,12 +4,9 @@ class Solution:
     def solveSudoku(self, board):
 
         digits = set("123456789")
-
         rows = [set() for _ in range(9)]
         cols = [set() for _ in range(9)]
         boxes = [set() for _ in range(9)]
-
-        # Initialize row, column and box sets
         for r in range(9):
             for c in range(9):
                 num = board[r][c]
@@ -27,7 +24,6 @@ class Solution:
             best_row = -1
             best_col = -1
 
-            # Find the empty cell with the fewest candidates
             for r in range(9):
                 for c in range(9):
 
@@ -50,8 +46,6 @@ class Solution:
 
                 if best_options is not None and len(best_options) == 1:
                     break
-
-            # Sudoku solved
             if best_options is None:
                 return True
 
@@ -59,7 +53,6 @@ class Solution:
             c = best_col
             b = (r // 3) * 3 + (c // 3)
 
-            # Try each valid candidate
             for num in sorted(best_options):
 
                 board[r][c] = num
@@ -71,7 +64,6 @@ class Solution:
                 if backtrack():
                     return True
 
-                # Backtrack
                 board[r][c] = "."
 
                 rows[r].remove(num)
