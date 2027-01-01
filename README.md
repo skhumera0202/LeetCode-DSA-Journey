@@ -104,6 +104,7 @@ I believe consistent practice, patience, and understanding fundamentals are esse
 | [0047-permutations-ii](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0053-maximum-subarray) |
 ## Hash Table
 |  |
 | ------- |
@@ -184,6 +185,7 @@ I believe consistent practice, patience, and understanding fundamentals are esse
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0053-maximum-subarray) |
 ## Two Pointers
 |  |
 | ------- |
@@ -207,6 +209,7 @@ I believe consistent practice, patience, and understanding fundamentals are esse
 | [0032-longest-valid-parentheses](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0044-wildcard-matching) |
+| [0053-maximum-subarray](https://github.com/skhumera0202/LeetCode-DSA-Journey/tree/master/0053-maximum-subarray) |
 ## Manacher
 |  |
 | ------- |
